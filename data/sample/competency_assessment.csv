@@ -1,0 +1,646 @@
+employee_id,competency,required_level,current_level
+E0001,Communication,4,4
+E0001,Consultative selling,4,3
+E0001,Time management,3,5
+E0002,Communication,4,3
+E0002,Consultative selling,4,4
+E0002,Time management,3,4
+E0003,Communication,4,4
+E0003,Consultative selling,4,5
+E0003,Time management,3,5
+E0004,Communication,4,2
+E0004,Consultative selling,4,2
+E0004,Time management,3,4
+E0005,Communication,4,3
+E0005,Consultative selling,4,3
+E0005,Time management,3,4
+E0006,Communication,4,2
+E0006,Consultative selling,4,2
+E0006,Time management,3,4
+E0007,Communication,4,3
+E0007,Consultative selling,4,3
+E0007,Time management,3,3
+E0008,Communication,4,3
+E0008,Consultative selling,4,2
+E0008,Time management,3,4
+E0009,Communication,4,3
+E0009,Consultative selling,4,2
+E0009,Time management,3,4
+E0010,Communication,4,3
+E0010,Consultative selling,4,3
+E0010,Time management,3,3
+E0011,Communication,4,3
+E0011,Consultative selling,4,2
+E0011,Time management,3,3
+E0012,Communication,4,4
+E0012,Consultative selling,4,2
+E0012,Time management,3,4
+E0013,Communication,4,4
+E0013,Consultative selling,4,4
+E0013,Time management,3,2
+E0014,Communication,4,4
+E0014,Consultative selling,4,3
+E0014,Time management,3,4
+E0015,Communication,4,2
+E0015,Consultative selling,4,3
+E0015,Time management,3,4
+E0016,Communication,4,3
+E0016,Consultative selling,4,3
+E0016,Time management,3,3
+E0017,Communication,4,5
+E0017,Consultative selling,4,3
+E0017,Time management,3,2
+E0018,Communication,4,3
+E0018,Consultative selling,4,2
+E0018,Time management,3,1
+E0019,Communication,4,3
+E0019,Consultative selling,4,4
+E0019,Time management,3,4
+E0020,Communication,4,3
+E0020,Consultative selling,4,3
+E0020,Time management,3,5
+E0021,Communication,4,3
+E0021,Consultative selling,4,3
+E0021,Time management,3,3
+E0022,Communication,4,3
+E0022,Consultative selling,4,3
+E0022,Time management,3,4
+E0023,Communication,4,4
+E0023,Consultative selling,4,2
+E0023,Time management,3,4
+E0024,Communication,4,3
+E0024,Consultative selling,4,4
+E0024,Time management,3,2
+E0025,Communication,4,3
+E0025,Consultative selling,4,3
+E0025,Time management,3,2
+E0026,Communication,4,5
+E0026,Consultative selling,4,4
+E0026,Time management,3,3
+E0027,Communication,4,4
+E0027,Consultative selling,4,3
+E0027,Time management,3,2
+E0028,Communication,4,4
+E0028,Consultative selling,4,3
+E0028,Time management,3,4
+E0029,Communication,4,3
+E0029,Consultative selling,4,3
+E0029,Time management,3,4
+E0030,Communication,4,4
+E0030,Consultative selling,4,3
+E0030,Time management,3,4
+E0031,Communication,4,5
+E0031,Consultative selling,4,3
+E0031,Time management,3,3
+E0032,Communication,4,2
+E0032,Consultative selling,4,4
+E0032,Time management,3,4
+E0033,Communication,4,4
+E0033,Consultative selling,4,3
+E0033,Time management,3,3
+E0034,Communication,4,3
+E0034,Consultative selling,4,3
+E0034,Time management,3,3
+E0035,Communication,4,4
+E0035,Consultative selling,4,4
+E0035,Time management,3,4
+E0036,Communication,4,3
+E0036,Consultative selling,4,2
+E0036,Time management,3,3
+E0037,Communication,4,5
+E0037,Consultative selling,4,3
+E0037,Time management,3,4
+E0038,Communication,4,3
+E0038,Consultative selling,4,2
+E0038,Time management,3,3
+E0039,Communication,4,4
+E0039,Consultative selling,4,3
+E0039,Time management,3,4
+E0040,Communication,4,3
+E0040,Consultative selling,4,3
+E0040,Time management,3,2
+E0041,Communication,4,3
+E0041,Consultative selling,4,2
+E0041,Time management,3,4
+E0042,Communication,4,3
+E0042,Consultative selling,4,4
+E0042,Time management,3,5
+E0043,Communication,4,3
+E0043,Consultative selling,4,3
+E0043,Time management,3,4
+E0044,Communication,4,4
+E0044,Consultative selling,4,2
+E0044,Time management,3,4
+E0045,Communication,4,5
+E0045,Consultative selling,4,3
+E0045,Time management,3,4
+E0046,Communication,4,3
+E0046,Consultative selling,4,3
+E0046,Time management,3,3
+E0047,Communication,4,2
+E0047,Consultative selling,4,4
+E0047,Time management,3,3
+E0048,Communication,4,4
+E0048,Consultative selling,4,4
+E0048,Time management,3,4
+E0049,Communication,4,4
+E0049,Consultative selling,4,5
+E0049,Time management,3,4
+E0050,Communication,4,3
+E0050,Consultative selling,4,2
+E0050,Time management,3,4
+E0051,Communication,4,5
+E0051,Consultative selling,4,4
+E0051,Time management,3,3
+E0052,Communication,4,3
+E0052,Consultative selling,4,3
+E0052,Time management,3,4
+E0053,Communication,4,3
+E0053,Consultative selling,4,3
+E0053,Time management,3,4
+E0054,Communication,4,3
+E0054,Consultative selling,4,3
+E0054,Time management,3,4
+E0055,Communication,4,3
+E0055,Consultative selling,4,3
+E0055,Time management,3,5
+E0056,Communication,4,4
+E0056,Consultative selling,4,3
+E0056,Time management,3,2
+E0057,Communication,4,4
+E0057,Consultative selling,4,2
+E0057,Time management,3,3
+E0058,Communication,4,4
+E0058,Consultative selling,4,4
+E0058,Time management,3,4
+E0059,Communication,4,2
+E0059,Consultative selling,4,3
+E0059,Time management,3,3
+E0060,Communication,4,4
+E0060,Consultative selling,4,5
+E0060,Time management,3,4
+E0061,Process & SOP adherence,4,3
+E0061,Communication,3,3
+E0061,Time management,4,4
+E0061,Team leadership,3,3
+E0062,Process & SOP adherence,4,3
+E0062,Communication,3,4
+E0062,Time management,4,3
+E0062,Team leadership,3,4
+E0063,Process & SOP adherence,4,5
+E0063,Communication,3,5
+E0063,Time management,4,4
+E0063,Team leadership,3,4
+E0064,Process & SOP adherence,4,3
+E0064,Communication,3,3
+E0064,Time management,4,3
+E0064,Team leadership,3,2
+E0065,Process & SOP adherence,4,2
+E0065,Communication,3,4
+E0065,Time management,4,3
+E0065,Team leadership,3,3
+E0066,Process & SOP adherence,4,4
+E0066,Communication,3,2
+E0066,Time management,4,3
+E0066,Team leadership,3,3
+E0067,Process & SOP adherence,4,4
+E0067,Communication,3,3
+E0067,Time management,4,4
+E0067,Team leadership,3,3
+E0068,Process & SOP adherence,4,2
+E0068,Communication,3,2
+E0068,Time management,4,4
+E0068,Team leadership,3,3
+E0069,Process & SOP adherence,4,2
+E0069,Communication,3,5
+E0069,Time management,4,5
+E0069,Team leadership,3,5
+E0070,Process & SOP adherence,4,3
+E0070,Communication,3,3
+E0070,Time management,4,3
+E0070,Team leadership,3,5
+E0071,Process & SOP adherence,4,4
+E0071,Communication,3,5
+E0071,Time management,4,3
+E0071,Team leadership,3,4
+E0072,Process & SOP adherence,4,2
+E0072,Communication,3,3
+E0072,Time management,4,4
+E0072,Team leadership,3,2
+E0073,Process & SOP adherence,4,5
+E0073,Communication,3,4
+E0073,Time management,4,3
+E0073,Team leadership,3,3
+E0074,Process & SOP adherence,4,3
+E0074,Communication,3,4
+E0074,Time management,4,3
+E0074,Team leadership,3,3
+E0075,Process & SOP adherence,4,3
+E0075,Communication,3,2
+E0075,Time management,4,2
+E0075,Team leadership,3,3
+E0076,Process & SOP adherence,4,5
+E0076,Communication,3,3
+E0076,Time management,4,4
+E0076,Team leadership,3,3
+E0077,Process & SOP adherence,4,3
+E0077,Communication,3,5
+E0077,Time management,4,4
+E0077,Team leadership,3,5
+E0078,Process & SOP adherence,4,3
+E0078,Communication,3,4
+E0078,Time management,4,4
+E0078,Team leadership,3,3
+E0079,Process & SOP adherence,4,4
+E0079,Communication,3,3
+E0079,Time management,4,4
+E0079,Team leadership,3,3
+E0080,Process & SOP adherence,4,3
+E0080,Communication,3,3
+E0080,Time management,4,4
+E0080,Team leadership,3,4
+E0081,Process & SOP adherence,4,3
+E0081,Communication,3,3
+E0081,Time management,4,2
+E0081,Team leadership,3,4
+E0082,Process & SOP adherence,4,3
+E0082,Communication,3,2
+E0082,Time management,4,4
+E0082,Team leadership,3,4
+E0083,Process & SOP adherence,4,2
+E0083,Communication,3,3
+E0083,Time management,4,3
+E0083,Team leadership,3,2
+E0084,Process & SOP adherence,4,4
+E0084,Communication,3,3
+E0084,Time management,4,3
+E0084,Team leadership,3,3
+E0085,Process & SOP adherence,4,3
+E0085,Communication,3,4
+E0085,Time management,4,3
+E0085,Team leadership,3,2
+E0086,Process & SOP adherence,4,2
+E0086,Communication,3,5
+E0086,Time management,4,4
+E0086,Team leadership,3,3
+E0087,Process & SOP adherence,4,4
+E0087,Communication,3,4
+E0087,Time management,4,4
+E0087,Team leadership,3,5
+E0088,Process & SOP adherence,4,3
+E0088,Communication,3,2
+E0088,Time management,4,3
+E0088,Team leadership,3,2
+E0089,Process & SOP adherence,4,4
+E0089,Communication,3,4
+E0089,Time management,4,3
+E0089,Team leadership,3,2
+E0090,Process & SOP adherence,4,3
+E0090,Communication,3,4
+E0090,Time management,4,1
+E0090,Team leadership,3,3
+E0091,Process & SOP adherence,4,2
+E0091,Communication,3,4
+E0091,Time management,4,3
+E0091,Team leadership,3,3
+E0092,Process & SOP adherence,4,3
+E0092,Communication,3,3
+E0092,Time management,4,5
+E0092,Team leadership,3,4
+E0093,Process & SOP adherence,4,3
+E0093,Communication,3,3
+E0093,Time management,4,2
+E0093,Team leadership,3,3
+E0094,Process & SOP adherence,4,4
+E0094,Communication,3,3
+E0094,Time management,4,4
+E0094,Team leadership,3,2
+E0095,Process & SOP adherence,4,3
+E0095,Communication,3,3
+E0095,Time management,4,5
+E0095,Team leadership,3,5
+E0096,Process & SOP adherence,4,4
+E0096,Communication,3,3
+E0096,Time management,4,4
+E0096,Team leadership,3,3
+E0097,Process & SOP adherence,4,3
+E0097,Communication,3,3
+E0097,Time management,4,3
+E0097,Team leadership,3,3
+E0098,Process & SOP adherence,4,3
+E0098,Communication,3,4
+E0098,Time management,4,3
+E0098,Team leadership,3,3
+E0099,Process & SOP adherence,4,3
+E0099,Communication,3,3
+E0099,Time management,4,3
+E0099,Team leadership,3,3
+E0100,Process & SOP adherence,4,3
+E0100,Communication,3,2
+E0100,Time management,4,4
+E0100,Team leadership,3,2
+E0101,Process & SOP adherence,4,3
+E0101,Communication,3,4
+E0101,Time management,4,2
+E0101,Team leadership,3,4
+E0102,Process & SOP adherence,4,4
+E0102,Communication,3,3
+E0102,Time management,4,3
+E0102,Team leadership,3,3
+E0103,Process & SOP adherence,4,3
+E0103,Communication,3,3
+E0103,Time management,4,3
+E0103,Team leadership,3,3
+E0104,Process & SOP adherence,4,3
+E0104,Communication,3,4
+E0104,Time management,4,4
+E0104,Team leadership,3,3
+E0105,Process & SOP adherence,4,4
+E0105,Communication,3,4
+E0105,Time management,4,3
+E0105,Team leadership,3,4
+E0106,Classroom technology,4,3
+E0106,Communication,4,4
+E0106,Time management,3,4
+E0107,Classroom technology,4,2
+E0107,Communication,4,3
+E0107,Time management,3,4
+E0108,Classroom technology,4,3
+E0108,Communication,4,4
+E0108,Time management,3,3
+E0109,Classroom technology,4,3
+E0109,Communication,4,4
+E0109,Time management,3,4
+E0110,Classroom technology,4,3
+E0110,Communication,4,2
+E0110,Time management,3,4
+E0111,Classroom technology,4,3
+E0111,Communication,4,2
+E0111,Time management,3,4
+E0112,Classroom technology,4,2
+E0112,Communication,4,3
+E0112,Time management,3,4
+E0113,Classroom technology,4,4
+E0113,Communication,4,3
+E0113,Time management,3,4
+E0114,Classroom technology,4,5
+E0114,Communication,4,5
+E0114,Time management,3,4
+E0115,Classroom technology,4,2
+E0115,Communication,4,2
+E0115,Time management,3,3
+E0116,Classroom technology,4,3
+E0116,Communication,4,4
+E0116,Time management,3,4
+E0117,Classroom technology,4,4
+E0117,Communication,4,3
+E0117,Time management,3,4
+E0118,Classroom technology,4,3
+E0118,Communication,4,4
+E0118,Time management,3,4
+E0119,Classroom technology,4,3
+E0119,Communication,4,3
+E0119,Time management,3,4
+E0120,Classroom technology,4,2
+E0120,Communication,4,2
+E0120,Time management,3,4
+E0121,Classroom technology,4,3
+E0121,Communication,4,3
+E0121,Time management,3,2
+E0122,Classroom technology,4,3
+E0122,Communication,4,3
+E0122,Time management,3,3
+E0123,Classroom technology,4,1
+E0123,Communication,4,3
+E0123,Time management,3,5
+E0124,Classroom technology,4,3
+E0124,Communication,4,3
+E0124,Time management,3,4
+E0125,Classroom technology,4,4
+E0125,Communication,4,1
+E0125,Time management,3,4
+E0126,Classroom technology,4,3
+E0126,Communication,4,4
+E0126,Time management,3,5
+E0127,Classroom technology,4,4
+E0127,Communication,4,4
+E0127,Time management,3,4
+E0128,Classroom technology,4,3
+E0128,Communication,4,3
+E0128,Time management,3,4
+E0129,Classroom technology,4,3
+E0129,Communication,4,5
+E0129,Time management,3,3
+E0130,Classroom technology,4,3
+E0130,Communication,4,4
+E0130,Time management,3,5
+E0131,Classroom technology,4,3
+E0131,Communication,4,5
+E0131,Time management,3,3
+E0132,Classroom technology,4,3
+E0132,Communication,4,3
+E0132,Time management,3,4
+E0133,Classroom technology,4,4
+E0133,Communication,4,2
+E0133,Time management,3,3
+E0134,Classroom technology,4,3
+E0134,Communication,4,3
+E0134,Time management,3,2
+E0135,Classroom technology,4,4
+E0135,Communication,4,4
+E0135,Time management,3,4
+E0136,Classroom technology,4,3
+E0136,Communication,4,4
+E0136,Time management,3,4
+E0137,Classroom technology,4,4
+E0137,Communication,4,3
+E0137,Time management,3,3
+E0138,Classroom technology,4,3
+E0138,Communication,4,3
+E0138,Time management,3,4
+E0139,Classroom technology,4,3
+E0139,Communication,4,3
+E0139,Time management,3,4
+E0140,Classroom technology,4,3
+E0140,Communication,4,5
+E0140,Time management,3,4
+E0141,Classroom technology,4,3
+E0141,Communication,4,5
+E0141,Time management,3,5
+E0142,Classroom technology,4,5
+E0142,Communication,4,4
+E0142,Time management,3,4
+E0143,Classroom technology,4,4
+E0143,Communication,4,3
+E0143,Time management,3,3
+E0144,Classroom technology,4,3
+E0144,Communication,4,4
+E0144,Time management,3,3
+E0145,Classroom technology,4,2
+E0145,Communication,4,2
+E0145,Time management,3,4
+E0146,Classroom technology,4,3
+E0146,Communication,4,4
+E0146,Time management,3,4
+E0147,Classroom technology,4,3
+E0147,Communication,4,3
+E0147,Time management,3,4
+E0148,Classroom technology,4,2
+E0148,Communication,4,3
+E0148,Time management,3,3
+E0149,Classroom technology,4,4
+E0149,Communication,4,3
+E0149,Time management,3,3
+E0150,Classroom technology,4,3
+E0150,Communication,4,4
+E0150,Time management,3,5
+E0151,Classroom technology,4,1
+E0151,Communication,4,3
+E0151,Time management,3,3
+E0152,Classroom technology,4,5
+E0152,Communication,4,5
+E0152,Time management,3,4
+E0153,Classroom technology,4,4
+E0153,Communication,4,5
+E0153,Time management,3,4
+E0154,Classroom technology,4,3
+E0154,Communication,4,5
+E0154,Time management,3,4
+E0155,Classroom technology,4,4
+E0155,Communication,4,3
+E0155,Time management,3,5
+E0156,Classroom technology,4,5
+E0156,Communication,4,4
+E0156,Time management,3,5
+E0157,Classroom technology,4,1
+E0157,Communication,4,4
+E0157,Time management,3,3
+E0158,Classroom technology,4,3
+E0158,Communication,4,4
+E0158,Time management,3,3
+E0159,Classroom technology,4,1
+E0159,Communication,4,4
+E0159,Time management,3,3
+E0160,Classroom technology,4,2
+E0160,Communication,4,3
+E0160,Time management,3,3
+E0161,Classroom technology,4,1
+E0161,Communication,4,4
+E0161,Time management,3,4
+E0162,Classroom technology,4,4
+E0162,Communication,4,5
+E0162,Time management,3,4
+E0163,Classroom technology,4,2
+E0163,Communication,4,3
+E0163,Time management,3,3
+E0164,Classroom technology,4,2
+E0164,Communication,4,3
+E0164,Time management,3,2
+E0165,Classroom technology,4,3
+E0165,Communication,4,2
+E0165,Time management,3,4
+E0166,Classroom technology,4,3
+E0166,Communication,4,3
+E0166,Time management,3,4
+E0167,Classroom technology,4,3
+E0167,Communication,4,3
+E0167,Time management,3,2
+E0168,Classroom technology,4,3
+E0168,Communication,4,5
+E0168,Time management,3,5
+E0169,Classroom technology,4,4
+E0169,Communication,4,4
+E0169,Time management,3,3
+E0170,Classroom technology,4,4
+E0170,Communication,4,4
+E0170,Time management,3,4
+E0171,Classroom technology,4,3
+E0171,Communication,4,4
+E0171,Time management,3,3
+E0172,Classroom technology,4,3
+E0172,Communication,4,3
+E0172,Time management,3,4
+E0173,Classroom technology,4,5
+E0173,Communication,4,4
+E0173,Time management,3,4
+E0174,Classroom technology,4,3
+E0174,Communication,4,4
+E0174,Time management,3,3
+E0175,Classroom technology,4,2
+E0175,Communication,4,4
+E0175,Time management,3,4
+E0176,Process & SOP adherence,4,4
+E0176,Communication,4,5
+E0176,Team leadership,3,3
+E0177,Process & SOP adherence,4,4
+E0177,Communication,4,3
+E0177,Team leadership,3,5
+E0178,Process & SOP adherence,4,2
+E0178,Communication,4,3
+E0178,Team leadership,3,3
+E0179,Process & SOP adherence,4,4
+E0179,Communication,4,4
+E0179,Team leadership,3,4
+E0180,Process & SOP adherence,4,2
+E0180,Communication,4,4
+E0180,Team leadership,3,3
+E0181,Process & SOP adherence,4,3
+E0181,Communication,4,4
+E0181,Team leadership,3,3
+E0182,Process & SOP adherence,4,2
+E0182,Communication,4,3
+E0182,Team leadership,3,2
+E0183,Process & SOP adherence,4,3
+E0183,Communication,4,4
+E0183,Team leadership,3,4
+E0184,Process & SOP adherence,4,5
+E0184,Communication,4,3
+E0184,Team leadership,3,2
+E0185,Process & SOP adherence,4,3
+E0185,Communication,4,3
+E0185,Team leadership,3,3
+E0186,Process & SOP adherence,4,4
+E0186,Communication,4,3
+E0186,Team leadership,3,1
+E0187,Process & SOP adherence,4,4
+E0187,Communication,4,3
+E0187,Team leadership,3,3
+E0188,Process & SOP adherence,4,3
+E0188,Communication,4,4
+E0188,Team leadership,3,3
+E0189,Process & SOP adherence,4,4
+E0189,Communication,4,4
+E0189,Team leadership,3,3
+E0190,Process & SOP adherence,4,4
+E0190,Communication,4,2
+E0190,Team leadership,3,3
+E0191,Process & SOP adherence,4,3
+E0191,Communication,4,3
+E0191,Team leadership,3,2
+E0192,Process & SOP adherence,4,5
+E0192,Communication,4,4
+E0192,Team leadership,3,2
+E0193,Process & SOP adherence,4,2
+E0193,Communication,4,3
+E0193,Team leadership,3,3
+E0194,Process & SOP adherence,4,3
+E0194,Communication,4,4
+E0194,Team leadership,3,3
+E0195,Process & SOP adherence,4,4
+E0195,Communication,4,3
+E0195,Team leadership,3,3
+E0196,Process & SOP adherence,4,5
+E0196,Communication,4,5
+E0196,Team leadership,3,3
+E0197,Process & SOP adherence,4,3
+E0197,Communication,4,3
+E0197,Team leadership,3,4
+E0198,Process & SOP adherence,4,3
+E0198,Communication,4,3
+E0198,Team leadership,3,3
+E0199,Process & SOP adherence,4,3
+E0199,Communication,4,3
+E0199,Team leadership,3,3
+E0200,Process & SOP adherence,4,2
+E0200,Communication,4,2
+E0200,Team leadership,3,3

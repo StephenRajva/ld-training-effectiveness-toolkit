@@ -1,0 +1,18 @@
+session_id,programme_id,date,start_time,duration_h,mode,trainer,venue,capacity
+S001,P01,2026-07-08,10:00,3.0,Classroom,T-Rohit,Room B,25
+S002,P01,2026-07-28,10:00,3.0,Classroom,T-Farah,Room B,25
+S003,P01,2026-07-31,10:00,3.0,Classroom,T-Divya,Room A,25
+S004,P01,2026-09-03,10:00,3.0,Classroom,T-Farah,Room B,25
+S005,P02,2026-09-14,10:00,4.0,Blended,T-Divya,Room B,40
+S006,P02,2026-07-07,14:30,4.0,Blended,T-Rohit,Room A,40
+S007,P03,2026-07-22,14:30,6.0,Classroom,T-Rohit,Room A,25
+S008,P03,2026-08-24,14:30,6.0,Classroom,T-Anand,Room B,25
+S009,P03,2026-09-17,14:30,6.0,Classroom,T-Rohit,Room A,25
+S010,P03,2026-09-16,10:00,6.0,Classroom,T-Divya,Room B,25
+S011,P04,2026-09-25,10:00,2.0,Virtual,T-Anand,Virtual,40
+S012,P04,2026-08-31,10:00,2.0,Virtual,T-Farah,Virtual,40
+S013,P05,2026-07-17,14:30,2.0,Virtual,T-Divya,Virtual,40
+S014,P05,2026-08-03,10:00,2.0,Virtual,T-Anand,Virtual,40
+S015,P06,2026-08-28,14:30,1.5,Virtual,T-Rohit,Virtual,40
+S016,P06,2026-07-14,14:30,1.5,Virtual,T-Farah,Virtual,40
+S017,P06,2026-07-08,10:00,1.5,Virtual,T-Rohit,Virtual,25

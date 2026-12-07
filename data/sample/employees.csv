@@ -1,0 +1,201 @@
+employee_id,function,branch,tenure_years
+E0001,Sales,Chennai,5
+E0002,Sales,Hyderabad,8
+E0003,Sales,Pune,6
+E0004,Sales,Chennai,2
+E0005,Sales,Bengaluru-South,2
+E0006,Sales,Bengaluru-North,7
+E0007,Sales,Chennai,0
+E0008,Sales,Pune,7
+E0009,Sales,Bengaluru-South,7
+E0010,Sales,Bengaluru-South,4
+E0011,Sales,Chennai,2
+E0012,Sales,Bengaluru-North,2
+E0013,Sales,Hyderabad,2
+E0014,Sales,Chennai,4
+E0015,Sales,Pune,4
+E0016,Sales,Pune,4
+E0017,Sales,Pune,8
+E0018,Sales,Chennai,7
+E0019,Sales,Hyderabad,5
+E0020,Sales,Bengaluru-North,8
+E0021,Sales,Pune,1
+E0022,Sales,Chennai,1
+E0023,Sales,Chennai,5
+E0024,Sales,Bengaluru-South,0
+E0025,Sales,Pune,0
+E0026,Sales,Bengaluru-South,4
+E0027,Sales,Chennai,4
+E0028,Sales,Chennai,8
+E0029,Sales,Chennai,5
+E0030,Sales,Pune,4
+E0031,Sales,Bengaluru-North,4
+E0032,Sales,Bengaluru-North,2
+E0033,Sales,Chennai,0
+E0034,Sales,Bengaluru-South,1
+E0035,Sales,Chennai,6
+E0036,Sales,Chennai,1
+E0037,Sales,Hyderabad,3
+E0038,Sales,Pune,0
+E0039,Sales,Hyderabad,7
+E0040,Sales,Hyderabad,1
+E0041,Sales,Pune,2
+E0042,Sales,Chennai,7
+E0043,Sales,Bengaluru-South,4
+E0044,Sales,Chennai,7
+E0045,Sales,Hyderabad,5
+E0046,Sales,Bengaluru-South,6
+E0047,Sales,Pune,0
+E0048,Sales,Bengaluru-North,4
+E0049,Sales,Hyderabad,4
+E0050,Sales,Hyderabad,7
+E0051,Sales,Hyderabad,3
+E0052,Sales,Hyderabad,5
+E0053,Sales,Bengaluru-South,0
+E0054,Sales,Hyderabad,3
+E0055,Sales,Pune,2
+E0056,Sales,Bengaluru-North,1
+E0057,Sales,Bengaluru-North,7
+E0058,Sales,Pune,3
+E0059,Sales,Pune,8
+E0060,Sales,Bengaluru-North,5
+E0061,Operations,Pune,5
+E0062,Operations,Pune,5
+E0063,Operations,Pune,6
+E0064,Operations,Chennai,1
+E0065,Operations,Pune,3
+E0066,Operations,Bengaluru-North,2
+E0067,Operations,Bengaluru-South,3
+E0068,Operations,Chennai,0
+E0069,Operations,Pune,8
+E0070,Operations,Chennai,1
+E0071,Operations,Bengaluru-South,6
+E0072,Operations,Bengaluru-South,2
+E0073,Operations,Pune,7
+E0074,Operations,Bengaluru-South,5
+E0075,Operations,Pune,1
+E0076,Operations,Chennai,7
+E0077,Operations,Pune,8
+E0078,Operations,Hyderabad,8
+E0079,Operations,Chennai,5
+E0080,Operations,Bengaluru-North,1
+E0081,Operations,Pune,1
+E0082,Operations,Hyderabad,8
+E0083,Operations,Bengaluru-North,4
+E0084,Operations,Bengaluru-South,1
+E0085,Operations,Bengaluru-North,7
+E0086,Operations,Chennai,5
+E0087,Operations,Pune,5
+E0088,Operations,Bengaluru-South,3
+E0089,Operations,Chennai,3
+E0090,Operations,Bengaluru-North,2
+E0091,Operations,Hyderabad,0
+E0092,Operations,Chennai,7
+E0093,Operations,Pune,4
+E0094,Operations,Hyderabad,4
+E0095,Operations,Pune,2
+E0096,Operations,Pune,6
+E0097,Operations,Bengaluru-South,0
+E0098,Operations,Hyderabad,3
+E0099,Operations,Chennai,0
+E0100,Operations,Chennai,1
+E0101,Operations,Pune,8
+E0102,Operations,Bengaluru-South,5
+E0103,Operations,Hyderabad,3
+E0104,Operations,Bengaluru-South,4
+E0105,Operations,Pune,7
+E0106,Academics,Hyderabad,3
+E0107,Academics,Bengaluru-South,5
+E0108,Academics,Bengaluru-North,6
+E0109,Academics,Chennai,3
+E0110,Academics,Chennai,4
+E0111,Academics,Pune,6
+E0112,Academics,Hyderabad,8
+E0113,Academics,Chennai,1
+E0114,Academics,Pune,8
+E0115,Academics,Bengaluru-North,0
+E0116,Academics,Pune,6
+E0117,Academics,Hyderabad,7
+E0118,Academics,Hyderabad,1
+E0119,Academics,Chennai,3
+E0120,Academics,Chennai,7
+E0121,Academics,Chennai,0
+E0122,Academics,Chennai,5
+E0123,Academics,Pune,7
+E0124,Academics,Chennai,4
+E0125,Academics,Bengaluru-South,6
+E0126,Academics,Bengaluru-North,2
+E0127,Academics,Bengaluru-South,1
+E0128,Academics,Chennai,3
+E0129,Academics,Bengaluru-South,1
+E0130,Academics,Bengaluru-North,3
+E0131,Academics,Bengaluru-North,8
+E0132,Academics,Chennai,5
+E0133,Academics,Chennai,3
+E0134,Academics,Bengaluru-South,2
+E0135,Academics,Bengaluru-South,8
+E0136,Academics,Bengaluru-North,4
+E0137,Academics,Bengaluru-North,8
+E0138,Academics,Bengaluru-South,4
+E0139,Academics,Chennai,4
+E0140,Academics,Chennai,8
+E0141,Academics,Hyderabad,6
+E0142,Academics,Pune,5
+E0143,Academics,Chennai,3
+E0144,Academics,Chennai,7
+E0145,Academics,Bengaluru-North,3
+E0146,Academics,Hyderabad,8
+E0147,Academics,Bengaluru-South,0
+E0148,Academics,Bengaluru-North,3
+E0149,Academics,Bengaluru-South,4
+E0150,Academics,Pune,8
+E0151,Academics,Hyderabad,2
+E0152,Academics,Hyderabad,7
+E0153,Academics,Hyderabad,6
+E0154,Academics,Bengaluru-North,6
+E0155,Academics,Bengaluru-South,5
+E0156,Academics,Chennai,8
+E0157,Academics,Bengaluru-North,2
+E0158,Academics,Hyderabad,3
+E0159,Academics,Hyderabad,1
+E0160,Academics,Bengaluru-South,0
+E0161,Academics,Pune,1
+E0162,Academics,Bengaluru-North,8
+E0163,Academics,Chennai,7
+E0164,Academics,Pune,1
+E0165,Academics,Hyderabad,5
+E0166,Academics,Chennai,4
+E0167,Academics,Bengaluru-South,5
+E0168,Academics,Pune,5
+E0169,Academics,Bengaluru-North,2
+E0170,Academics,Bengaluru-South,8
+E0171,Academics,Hyderabad,4
+E0172,Academics,Bengaluru-North,5
+E0173,Academics,Pune,5
+E0174,Academics,Bengaluru-South,1
+E0175,Academics,Hyderabad,0
+E0176,HR & Admin,Hyderabad,3
+E0177,HR & Admin,Bengaluru-South,6
+E0178,HR & Admin,Hyderabad,7
+E0179,HR & Admin,Chennai,6
+E0180,HR & Admin,Chennai,1
+E0181,HR & Admin,Chennai,8
+E0182,HR & Admin,Hyderabad,7
+E0183,HR & Admin,Hyderabad,7
+E0184,HR & Admin,Chennai,4
+E0185,HR & Admin,Chennai,8
+E0186,HR & Admin,Bengaluru-North,0
+E0187,HR & Admin,Bengaluru-South,0
+E0188,HR & Admin,Pune,0
+E0189,HR & Admin,Bengaluru-North,2
+E0190,HR & Admin,Hyderabad,2
+E0191,HR & Admin,Chennai,1
+E0192,HR & Admin,Chennai,5
+E0193,HR & Admin,Bengaluru-North,0
+E0194,HR & Admin,Bengaluru-North,5
+E0195,HR & Admin,Bengaluru-South,1
+E0196,HR & Admin,Bengaluru-South,6
+E0197,HR & Admin,Bengaluru-South,0
+E0198,HR & Admin,Pune,2
+E0199,HR & Admin,Pune,8
+E0200,HR & Admin,Chennai,4
